@@ -4,7 +4,7 @@ Cybersecurity Specialist & Ethical Hacker
 
 I'm a cybersecurity enthusiast focused on Web Security, Ethical Hacking, OSINT, Vulnerability Assessment and Digital Forensics.
 
-Currently pursuing a BSc in Computer Science & Engineering (CSE) and continuously building practical skills through security research, labs, CTFs and real-world projects.
+Currently pursuing a BSc in Computer Science & Engineering (CSE) and continuously building practical skills through security research, labs, CTFs and real world projects.
 
 ---
 
@@ -36,7 +36,7 @@ Currently pursuing a BSc in Computer Science & Engineering (CSE) and continuousl
 
 🚀 Goals
 
-To become a highly skilled Cybersecurity Specialist, contribute to the security community, discover impactful vulnerabilities, and build practical security tools and solutions.
+To become a highly skilled Cybersecurity Specialist, contribute to the security community, discover impactful vulnerabilities and build practical security tools and solutions.
 
 📫 Connect With Me
 
